@@ -4,7 +4,7 @@ The official Node.js and TypeScript SDK for the [Rampsend](https://www.rampsend.
 transactional and marketing email, events, profiles, lists, automations, inboxes and webhooks.
 
 - Fully typed, generated from Rampsend's public API description, with a small hand-written core.
-- Zero runtime dependencies. Runs on Node 18+, Bun, Deno and edge runtimes (anything with `fetch` and Web Crypto).
+- Zero runtime dependencies. Runs on Node 20+, Bun, Deno and edge runtimes (anything with `fetch` and Web Crypto).
 - Safe by default: HTTPS only, automatic idempotency keys, narrow retries that never work around a limit.
 
 ## Install

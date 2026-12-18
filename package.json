@@ -19,7 +19,7 @@
   "type": "module",
   "sideEffects": false,
   "engines": {
-    "node": ">=18"
+    "node": ">=20"
   },
   "main": "./dist/cjs/index.cjs",
   "module": "./dist/esm/index.js",
